@@ -28,8 +28,9 @@ Formatted titles and links in readable format.
 Tested on multiple websites.
 
 ## Folder Structure
-Task6_WebScraper/
+WebScraper/
 │── src/
+│── bin/
 │── lib/
 │── output/
 │── README.md
@@ -37,10 +38,10 @@ Task6_WebScraper/
 ## How to Run
 
 1. Compile:
-javac -cp "lib/jsoup-1.17.2.jar" -d bin src/*.java
+javac -cp "lib/jsoup-1.22.2.jar" -d bin src\*.java
 
 2. Run:
-java -cp "bin;lib/jsoup-1.17.2.jar" Main
+java -cp "bin;lib/jsoup-1.22.2.jar" Main
 
 ## Output
 - Displays scraped data
