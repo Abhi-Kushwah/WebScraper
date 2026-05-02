@@ -13,8 +13,8 @@ public class ScraperService {
             Document doc = Jsoup.connect(url).get();
 
             // Example: News headlines (h2 tags)
-            Elements elements = doc.select("h2 a");
-
+            // Elements elements = doc.select("h2 a");
+            Elements elements = doc.select("h1 a, h2 a, h3 a");
             for (Element el : elements) {
                 String title = el.text();
                 String link = el.absUrl("href");
